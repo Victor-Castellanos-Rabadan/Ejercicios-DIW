@@ -2,3 +2,27 @@
     margin: 0;
     padding: 0;
 }
+
+.contenedor {
+    width: 500px;
+    margin: 50px auto 0;
+    text-align: center;
+}
+
+.item {
+    display: inline-block;
+    width: 150px;
+    padding: 57.8px 0;
+    margin: 5px;
+
+    background-color: blue;
+    color: white;
+
+    border-radius: 15px;
+    text-align: center;
+    font-size: 30px;
+}
+
+.item:active {
+    visibility: hidden;
+}
