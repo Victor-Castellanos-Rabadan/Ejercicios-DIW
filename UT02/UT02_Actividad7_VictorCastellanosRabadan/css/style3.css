@@ -1,4 +1,89 @@
 * {
     margin: 0;
     padding: 0;
+    font-family: 'Berkshire Swash';
+}
+
+header {
+    width: 100%;
+    height: 80px;
+
+    background-color: #7B2C08;
+    color: #F8BD3D;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12%;
+}
+
+header img {
+    width: 80px;
+    height: 80px;
+}
+
+.contenedor_buscador {
+    width: 350px;
+    height: 35px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.contenedor_buscador input {
+    width: 85%;
+    height: 100%;
+
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border: none;
+    text-align: center;
+}
+
+.contenedor_buscador input:focus {
+    background-color: #F8BD3D;
+}
+
+.contenedor_buscador input::placeholder {
+    color: #7B2C08;
+}
+
+.contenedor_buscador button {
+    width: 15%;
+    height: 100%;
+
+    background-color: #F8BD3D;
+    color: #7B2C08;
+    
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border: none;
+}
+
+nav {
+    width: 100%;
+    padding: 10px 0;
+
+    background-color: #F8BD3D;
+    text-align: center;
+}
+
+nav a {
+    margin-left: 20%;
+    color: #7B2C08;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:first-child {
+    margin-left: 0;
+}
+
+main > h2 {
+    width: 100%;
+    padding: 2px 0;
+
+    background-color: #7B2C08;
+    color: #F8BD3D;
+    text-align: center;
 }
