@@ -84,3 +84,12 @@ main > h2 {
     line-height: 40px;
     border-radius: 10px;
 }
+
+footer {
+    margin-top: 40px;
+    padding: 15px 0;
+
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+}
