@@ -31,8 +31,9 @@ header img {
 }
 
 .iconos {
-    display: flex;
     width: 25%;
+    display: flex;
+    flex-wrap: wrap;
     gap: 40px;
     text-align: center;
 }
@@ -49,4 +50,37 @@ header img {
 
 .icono:hover {
     color: orange;
+}
+
+main > h2 {
+    margin-bottom: 20px;
+
+    color: darkgreen;
+    text-align: center;
+    text-decoration: underline;
+    font-size: 28px;
+    font-family: 'Electrolize';
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.contenedor img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.contenedor p {
+    height: 40px;
+    background-color: darkgreen;
+    color: white;
+
+    font-size: 18px;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 10px;
 }
