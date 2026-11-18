@@ -80,8 +80,11 @@ main > h2 {
 
     font-size: 18px;
     text-align: center;
-    line-height: 40px;
     border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 footer {
