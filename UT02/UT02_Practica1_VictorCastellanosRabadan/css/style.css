@@ -4,6 +4,108 @@
     font-family: 'Funnel Sans';
 }
 
+:root {
+    --color-principal: white;
+    --color-detalles: #68C0B2;
+    --color-texto: black;
+}
+
+a {
+    color: var(--color-texto);
+    text-decoration: none;
+}
+
 img {
     width: 40px;
+}
+
+.contenedor_grid {
+    display: grid;
+    grid-template-rows: 120px;
+}
+
+header {
+    display: grid;
+    grid-template-rows: 20% 80%;
+}
+
+header > p {
+    background: linear-gradient(90deg, lightgreen, yellow);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header .contenedor_header {
+    background-color: var(--color-detalles);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7%;
+}
+
+header .contenedor_header > img {
+    width: 80px;
+    border-radius: 100px;
+}
+
+header .contenedor_header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+nav div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav div:hover {
+    color: var(--color-principal);
+}
+
+nav div:hover p {
+    text-decoration: underline;
+}
+
+.idioma {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.idioma img {
+    width: 20px;
+}
+
+.idioma .menu_idiomas {
+    display: none;
+    visibility: hidden;
+    position: absolute;
+    top: 121px;
+    background-color: var(--color-principal);
+    border: 3px solid var(--color-detalles);
+    border-radius: 5px;
+}
+
+.idioma .menu_idiomas div {
+    padding: 10px 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.idioma:hover .menu_idiomas {
+    display: block;
+    visibility: visible;
+}
+
+.idioma .menu_idiomas div:hover {
+    background-color: var(--color-detalles);
 }
