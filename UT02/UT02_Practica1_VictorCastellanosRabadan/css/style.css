@@ -5,11 +5,14 @@
 }
 
 :root {
-    --color-principal: white;
-    --color-detalles: #68C0B2;
     --color-texto: black;
-    --color-gradiante1: lightgreen;
-    --color-gradiante2: yellow;
+    --color-hover: white;
+    --bg-principal: white;
+    --bg-detalles: #68C0B2;
+    --bg-grad1: lightgreen;
+    --bg-grad2: yellow;
+    --bg-menus: lightgrey;
+    --border-hover: dodgerblue;
 }
 
 a {
@@ -23,7 +26,7 @@ img {
 
 .contenedor_grid {
     display: grid;
-    grid-template-rows: 120px 800px 1500px 500px;
+    grid-template-rows: 120px 650px 1500px 500px;
     grid-template-columns: 15% 85%;
     grid-template-areas: "head head" "menu main" "main2 main2" "foot foot";
 }
@@ -35,27 +38,27 @@ img {
 }
 
 .header > p {
-    background: linear-gradient(90deg, var(--color-gradiante1), var(--color-gradiante2));
+    background: linear-gradient(90deg, var(--bg-grad1), var(--bg-grad2));
     font-weight: bold;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.header .contenedor_header {
-    background-color: var(--color-detalles);
+.contenedor_header {
+    background-color: var(--bg-detalles);
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 7%;
+    gap: 100px;
 }
 
-.header .contenedor_header > img {
+.contenedor_header > img {
     width: 80px;
     border-radius: 100px;
 }
 
-.header .contenedor_header nav {
+.contenedor_header nav {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -69,7 +72,7 @@ nav div {
 }
 
 nav div:hover {
-    color: var(--color-principal);
+    color: var(--color-hover);
 }
 
 nav div:hover p {
@@ -88,17 +91,17 @@ nav div:hover p {
     width: 20px;
 }
 
-.idioma .menu_idiomas {
+.menu_idiomas {
     display: none;
     visibility: hidden;
     position: absolute;
     top: 121px;
-    background-color: var(--color-principal);
-    border: 3px solid var(--color-detalles);
+    background-color: var(--bg-principal);
+    border: 3px solid var(--bg-detalles);
     border-radius: 5px;
 }
 
-.idioma .menu_idiomas div {
+.menu_idiomas div {
     padding: 10px 24px;
     display: flex;
     justify-content: center;
@@ -111,18 +114,18 @@ nav div:hover p {
     visibility: visible;
 }
 
-.idioma .menu_idiomas div:hover {
-    background-color: var(--color-detalles);
+.menu_idiomas div:hover {
+    background-color: var(--bg-detalles);
 }
 
 .sidebar {
     grid-area: menu;
-    background-color: lightgrey;
+    background-color: var(--bg-menus);
     text-align: center;
 }
 
 .contendor_lugares h3 {
-    padding: 20px 0 8px;
+    padding: 18px 0 8px;
 }
 
 .contendor_lugares ul li:hover {
@@ -131,6 +134,103 @@ nav div:hover p {
 
 .contenedor_main1 {
     grid-area: main;
+    background-color: var(--bg-principal);
+}
+
+.contenedor_main1_1 {
+    height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.contenedor_promocion {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.contenedor_promocion h2 {
+    text-align: center;
+    font-size: 32px;
+}
+
+.contenedor_promocion p {
+    text-align: center;
+    font-size: 24px;
+}
+
+.contenedor_promocion button {
+    padding: 10px 20px;
+    background-color: var(--bg-detalles);
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+.contenedor_main1_1 video {
+    border: 5px solid var(--bg-detalles);
+    border-radius: 10px;
+}
+
+.contenedor_main1_2 {
+    width: 90%;
+    height: 200px;
+    margin: 25px auto 0;
+    background-color: var(--bg-menus);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.tabs {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.tab {
+    padding: 0 8px 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0.5;
+}
+
+.tab:first-child, .tab:hover {
+    opacity: 1;
+    font-weight: bold;
+    border-bottom: 3px solid var(--border-hover);
+}
+
+.formulario {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.item_formulario {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.item_formulario input, .item_formulario select {
+    width: 230px;
+    height: 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.boton_formulario {
+    padding: 0 20px;
+    background-color: var(--bg-detalles);
+    border-radius: 20px;
+    font-size: 16px;
 }
 
 .contenedor_main2 {
