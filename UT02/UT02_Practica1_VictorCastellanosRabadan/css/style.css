@@ -8,6 +8,8 @@
     --color-principal: white;
     --color-detalles: #68C0B2;
     --color-texto: black;
+    --color-gradiante1: lightgreen;
+    --color-gradiante2: yellow;
 }
 
 a {
@@ -21,23 +23,26 @@ img {
 
 .contenedor_grid {
     display: grid;
-    grid-template-rows: 120px;
+    grid-template-rows: 120px 800px 1500px 500px;
+    grid-template-columns: 15% 85%;
+    grid-template-areas: "head head" "menu main" "main2 main2" "foot foot";
 }
 
-header {
+.header {
+    grid-area: head;
     display: grid;
     grid-template-rows: 20% 80%;
 }
 
-header > p {
-    background: linear-gradient(90deg, lightgreen, yellow);
+.header > p {
+    background: linear-gradient(90deg, var(--color-gradiante1), var(--color-gradiante2));
     font-weight: bold;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-header .contenedor_header {
+.header .contenedor_header {
     background-color: var(--color-detalles);
     display: flex;
     justify-content: center;
@@ -45,12 +50,12 @@ header .contenedor_header {
     gap: 7%;
 }
 
-header .contenedor_header > img {
+.header .contenedor_header > img {
     width: 80px;
     border-radius: 100px;
 }
 
-header .contenedor_header nav {
+.header .contenedor_header nav {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -108,4 +113,30 @@ nav div:hover p {
 
 .idioma .menu_idiomas div:hover {
     background-color: var(--color-detalles);
+}
+
+.sidebar {
+    grid-area: menu;
+    background-color: lightgrey;
+    text-align: center;
+}
+
+.contendor_lugares h3 {
+    padding: 20px 0 8px;
+}
+
+.contendor_lugares ul li:hover {
+    text-decoration: underline;
+}
+
+.contenedor_main1 {
+    grid-area: main;
+}
+
+.contenedor_main2 {
+    grid-area: main2;
+}
+
+footer {
+    grid-area: foot;
 }
