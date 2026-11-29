@@ -13,11 +13,9 @@
     --bg-grad2: yellow;
     --bg-menus: lightgrey;
     --border-hover: dodgerblue;
-}
-
-a {
-    color: var(--color-texto);
-    text-decoration: none;
+    --color-tarjeta-detalles: lightgrey;
+    --color-tarjeta-descuento: red;
+    --color-tarjeta-blackfriday: black;
 }
 
 img {
@@ -26,18 +24,18 @@ img {
 
 .contenedor_grid {
     display: grid;
-    grid-template-rows: 120px 650px 1500px 500px;
+    grid-template-rows: repeat(4, auto);
     grid-template-columns: 15% 85%;
     grid-template-areas: "head head" "menu main" "main2 main2" "foot foot";
 }
 
 .header {
     grid-area: head;
-    display: grid;
-    grid-template-rows: 20% 80%;
+    height: 120px;
 }
 
 .header > p {
+    height: 20%;
     background: linear-gradient(90deg, var(--bg-grad1), var(--bg-grad2));
     font-weight: bold;
     display: flex;
@@ -46,6 +44,7 @@ img {
 }
 
 .contenedor_header {
+    height: 80%;
     background-color: var(--bg-detalles);
     display: flex;
     justify-content: center;
@@ -59,15 +58,13 @@ img {
 }
 
 .contenedor_header nav {
+    width: 60%;
     display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 100px;
+    justify-content: space-between;
 }
 
 nav div {
     display: flex;
-    justify-content: center;
     align-items: center;
 }
 
@@ -91,9 +88,13 @@ nav div:hover p {
     width: 20px;
 }
 
+.idioma a {
+    color: var(--color-texto);
+    text-decoration: none;
+}
+
 .menu_idiomas {
     display: none;
-    visibility: hidden;
     position: absolute;
     top: 121px;
     background-color: var(--bg-principal);
@@ -105,13 +106,11 @@ nav div:hover p {
     padding: 10px 24px;
     display: flex;
     justify-content: center;
-    align-items: center;
     gap: 10px;
 }
 
 .idioma:hover .menu_idiomas {
     display: block;
-    visibility: visible;
 }
 
 .menu_idiomas div:hover {
@@ -176,12 +175,11 @@ nav div:hover p {
 .contenedor_main1_2 {
     width: 90%;
     height: 200px;
-    margin: 25px auto 0;
+    margin: 25px auto;
     background-color: var(--bg-menus);
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    align-items: center;
     border-radius: 10px;
 }
 
@@ -194,7 +192,6 @@ nav div:hover p {
 .tab {
     padding: 0 8px 5px;
     display: flex;
-    justify-content: center;
     align-items: center;
     opacity: 0.5;
 }
@@ -214,12 +211,11 @@ nav div:hover p {
 .item_formulario {
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
 }
 
 .item_formulario input, .item_formulario select {
-    width: 230px;
+    width: 240px;
     height: 30px;
     border: none;
     border-radius: 10px;
@@ -235,6 +231,118 @@ nav div:hover p {
 
 .contenedor_main2 {
     grid-area: main2;
+}
+
+.contenedor_main2 h2 {
+    background-color: var(--bg-detalles);
+    text-align: center;
+}
+
+.contenedor_main2_1 {
+    padding: 30px 40px 30px 0;
+    background-image: url(../multimedia/fondo_main.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom left;
+    display: grid;
+    grid-template-columns: repeat(3, 260px);
+    grid-template-rows: repeat(2, 320px);
+    justify-content: end;
+    align-content: center;
+    row-gap: 40px;
+    column-gap: 70px;
+}
+
+.tarjeta {
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-principal);
+    border: 1px solid var(--color-tarjeta-detalles);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.contenido_tarjeta {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.contenido_tarjeta img {
+    width: 100%;
+    height: 50%;
+    display: block;
+}
+
+.contenido_tarjeta h3 {
+    height: 6%;
+    color: var(--bg-detalles);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.detalles {
+    height: 18%;
+    padding-left: 10px;
+    color: var(--color-tarjeta-detalles);
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.oferta {
+    height: 5%;
+    color: var(--color-tarjeta-descuento);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flash {
+    height: 5%;
+    font-weight: bold;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.precio_antiguo {
+    height: 5%;
+    color: var(--color-tarjeta-detalles);
+    font-size: 12px;
+    text-decoration: line-through;
+    display: flex;
+    justify-content: end;
+    align-items: flex-end; 
+}
+
+.precio_nuevo {
+    height: 11%;
+    margin-top: auto;
+    display: flex;
+    justify-content: end;
+    gap: 1px;
+}
+
+.precio_nuevo p {
+    height: 100%;
+    padding: 0 15px;
+    background-color: var(--bg-detalles);
+    font-size: 14px;
+    border-top-left-radius: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.precio_nuevo button {
+    height: 100%;
+    background-color: var(--bg-detalles);
+    border: none;
+    display: flex;
+    align-items: center;
 }
 
 footer {
