@@ -18,10 +18,6 @@
     --color-tarjeta-blackfriday: black;
 }
 
-img {
-    width: 40px;
-}
-
 .contenedor_grid {
     display: grid;
     grid-template-rows: repeat(4, auto);
@@ -347,4 +343,52 @@ nav div:hover p {
 
 footer {
     grid-area: foot;
+    background-image: url(../multimedia/fondo_cabecera.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.contenedor_footer {
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.contenedor_footer img {
+    width: 150px;
+    border-radius: 100px;
+}
+
+.enlaces_footer {
+    width: 180px;
+}
+
+.enlaces_footer h4 {
+    text-align: center;
+    padding-bottom: 8px;
+}
+
+.enlaces_footer ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.enlaces_footer li {
+    list-style: none;
+}
+
+.enlaces_footer li:hover {
+    text-decoration: underline;
+}
+
+.enlaces_footer a:hover {
+    text-decoration: underline;
+}
+
+.footer_bottom {
+    padding: 20px 0;
+    text-align: center
 }
